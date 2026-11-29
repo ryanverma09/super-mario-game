@@ -86,7 +86,3 @@ Levels are text files in the `levels` folder. Each character is one tile:
 
 Name new levels `level3.txt`, `level4.txt` and so on. The game finds them automatically.
 
-## Credits
-
-- Graphics: [Kenney.nl](https://kenney.nl) (CC0)
-- Sound effects: made with [jsfxr](https://sfxr.me)
